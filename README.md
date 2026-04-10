@@ -6,7 +6,7 @@ A one-click setup for developing WeChat projects with OpenCode in GitHub Codespa
 
 Click the button below to create a new Codespace with OpenCode pre-installed:
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/laizhuqiang/one-click-opencode-wechat)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/YOUR_USERNAME/one-click-opencode-wechat)
 
 The Codespace will automatically:
 
